@@ -1,0 +1,159 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    background: #121212;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  /* App container */
+  .app-container {
+    width: 90%;
+    max-width: 1200px;
+    background: #1e1e1e;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px #00c6ff, 0 0 20px #0072ff;
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  @keyframes glow {
+    from { text-shadow: 0 0 5px #00c6ff, 0 0 10px #0072ff; }
+    to { text-shadow: 0 0 20px #00c6ff, 0 0 40px #0072ff; }
+  }
+  
+  /* Content Layout */
+  .content {
+    display: flex;
+    gap: 20px;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 250px;
+    background: #2a2a2a;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .search-box {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    width: 100%;
+    margin-left: 2px;
+    margin-right: 2px;
+  }
+  
+  .btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #0072ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 2px;
+    margin-bottom: 5px;
+    margin-right: 2px;
+  }
+  
+  .btn:hover {
+    background: #00c6ff;
+  }
+  
+  /* Weather Panel */
+  .weather-panel {
+    flex: 1;
+    background: #2a2a2a;
+    border-radius: 10px;
+    padding: 20px;
+  }
+  
+  .city-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+  }
+  
+  .city-name {
+    font-size: 1.5rem;
+  }
+  
+  .weather-icon {
+    font-size: 2rem;
+  }
+  
+  /* Weather info */
+  .weather-info {
+    text-align: center;
+    margin: 20px 0;
+  }
+  
+  .temperature {
+    font-size: 3rem;
+    margin-bottom: 10px;
+  }
+  
+  .condition {
+    font-size: 1.2rem;
+    color: #ccc;
+  }
+  
+  /* Extra info cards */
+  .extra-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .card {
+    flex: 1 1 150px;
+    background: #3a3a3a;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  /* Forecast */
+  .forecast {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .forecast-day {
+    flex: 1;
+    background: #3a3a3a;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  

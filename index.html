@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">Weather Today</h1>
+    </header>
+
+    <div class="content">
+      
+      <!-- Sidebar (Search + Saved Cities) -->
+      <aside class="sidebar">
+        <input id="searchInput" type="search" placeholder="Enter City" class="search-box">
+        <button id="addCityBtn" class="btn add-city">Add City</button>
+
+        <div class="saved-cities" id="CitiesList">
+          <button class="btn city-btn">New York</button>
+          <button  class="btn city-btn">London</button>
+          <button  class="btn city-btn">Tokyo</button>
+          <button  class="btn city-btn">Delhi</button>
+        </div>
+      </aside>
+
+      <!-- Main Weather Panel -->
+      <main class="weather-panel">
+        
+        <div class="city-header">
+          <h2 class="city-name" id="CityName">Current City</h2>
+          <div class="weather-icon" id="WeatherIcon">☀️</div>
+        </div>
+
+        <div class="weather-info">
+          <h1 class="temperature" id="temperature">25°C</h1>
+          <p class="condition" id="condition">Sunny</p>
+        </div>
+
+        <!-- Extra Info -->
+        <div class="extra-info">
+          <div class="card">Humidity: <span id="Humidity">--</span></div>
+          <div class="card">Wind: <span id="Wind">--</span></div>
+          <div class="card">Feels Like: <span id="Feels">--</span></div>
+          <div class="card">Sunrise: <span id="Sunrise">--</span></div>
+          <div class="card">Sunset: <span id="Sunset 
+            ">--</span></div>
+        </div>
+
+        <!-- Forecast Section -->
+        <div class="forecast" id="forecast">
+          <div class="forecast-day">Mon 🌤️ 28°C</div>
+          <div class="forecast-day">Tue 🌧️ 23°C</div>
+          <div class="forecast-day">Wed ⛅ 25°C</div>
+          <div class="forecast-day">Thu ☀️ 30°C</div>
+          <div class="forecast-day">Fri 🌩️ 22°C</div>
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+  <script src="app.js" defer></script>
+
+</body>
+</html>
